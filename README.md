@@ -1,5 +1,5 @@
 # Zippto Night Owl
-Run: `python pipeline.py <raw data folder>`, then `streamlit run app.py`.
+
 
 ## CFO memo: should Zippto continue midnight-to-4 AM delivery?
 **Restrict it.** Since launch (28 Sep to 22 Nov 2026) night orders lost ₹6.32 lakh (₹21.52 per order); day orders made ₹140.3 lakh.
