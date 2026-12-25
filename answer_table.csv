@@ -1,0 +1,28 @@
+question,measure,value
+1,delivered orders,316981.0
+2,net GMV INR Bengaluru,32123771.74
+2,net GMV INR Mumbai,29164027.49
+2,net GMV INR Gurugram,17017372.66
+2,net GMV INR Hyderabad,16815852.52
+3,night share %,16.8904
+4,AOV night INR,475.076
+5,on-time night %,80.3122
+6,CM/order night INR,-21.5218
+9,refund rate night %,2.7188
+6,CM/order night if refunds deducted (sensitivity),-24.3633
+4,AOV day INR,575.3008
+5,on-time day %,66.584
+6,CM/order day INR,97.1743
+9,refund rate day %,1.8104
+6,CM/order day if refunds deducted (sensitivity),94.8829
+7,worst city,Hyderabad
+7,night CM/order Bengaluru,-1.7692
+7,night CM/order Gurugram,-50.6547
+7,night CM/order Hyderabad,-52.1431
+7,night CM/order Mumbai,-9.4084
+8,night repeat %,85.7159
+10,duplicate rows removed,3702.0
+11,raw UTC rows,102224.0
+12,night orders/user free,0.7467
+12,night orders/user control,0.6501
+12,lift %,14.855

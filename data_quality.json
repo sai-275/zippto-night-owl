@@ -1,0 +1,15 @@
+{
+ "raw_rows": 340249,
+ "duplicates_removed": 3702,
+ "exact_duplicates": 1133,
+ "test_removed": 900,
+ "refund_rows": 10005,
+ "unmatched_refunds": 0,
+ "cancelled_excluded": 8661,
+ "delivered": 316981,
+ "utc_rows": 102224,
+ "zero_order_store_nights": 0,
+ "store_nights": 896,
+ "night_orders_at_non_night_stores": 0,
+ "last_date": "2026-11-22"
+}
